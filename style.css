@@ -1,0 +1,115 @@
+/* Font and Margin */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* 1. Header (Banner) */
+header {
+    background-color: #3498db; 
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+}
+
+/* Horizontal navigation list */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+ul li a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 2.(Main Content) */
+body > h2, body > p, body > ol, body > form, body > table {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* Highlight text About HTML */
+.highlight-text {
+    background-color: #fff9e6;
+    border-left: 4px solid #f39c12;
+    padding: 5px 10px;
+}
+
+/* 3. Button */
+button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="button"] {
+    background-color: #2ecc71; /* Send */
+    color: white;
+    border: none;
+    padding: 10px
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 4. Form */
+form {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    max-width: 600px;
+}
+
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* 5. Format Table */
+table {
+    width: 95%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+table th {
+    background-color: #2980b9; 
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+/* Màu chữ cho Grade trong bảng */
+.grade-a { color: green; font-weight: bold; }
+.grade-b { color: orange; font-weight: bold; }
+
+/* 6. Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
