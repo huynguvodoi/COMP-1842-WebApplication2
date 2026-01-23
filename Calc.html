@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>COMP1779 - JavaScript Tutorial 1</title>
+    </head>
+    <body>
+            <label for="input1">Input 1:</label><br>
+            <input type="text" id="input1" name="input1"><br><br>
+
+            <label for="input2">Input 2:</label><br>
+            <input type="text" id="input2" name="input2"><br><br>
+
+            <button onclick="calcArea()">Calc Area</button>
+            <button onclick="calcPerimeter()">Calc perimeter</button>
+            <button onclick="calcAverage()">Calc Average</button>
+            <br><br>
+            <button onclick="calcBMI()">Calc BMI</button>
+            <button onclick="calcTotalMinute()">Calc total minute</button>
+            <button onclick="findMax()">Find maxvalue</button>
+            <br><br>
+            <button onclick="resetForm()">Reset</button>
+
+            <p id="resultArea">Result is: </p>
+
+    <script>
+        // 1. Calculate Area (Giữ nguyên logic của bạn)
+        function calcArea() {
+            let newa = document.getElementById("input1").value;
+            let newb = document.getElementById("input2").value;
+            let result = newa * newb;
+            document.getElementById("resultArea").innerHTML = "Result Area is: " + result;
+        }
+
+        // 2. Calculate Perimeter
+        function calcPerimeter() {
+            let newa = Number(document.getElementById("input1").value);
+            let newb = Number(document.getElementById("input2").value);
+            let result = (newa + newb) * 2;
+            document.getElementById("resultArea").innerHTML = "Result perimeter is: " + result;
+        }
+
+        // 3. Calculate Average
+        function calcAverage() {
+            let newa = Number(document.getElementById("input1").value);
+            let newb = Number(document.getElementById("input2").value);
+            let result = (newa + newb) / 2;
+            document.getElementById("resultArea").innerHTML = "Result Average is: " + result;
+        }
+
+        // 4. Calculate BMI (Weight / Height^2)
+        function calcBMI() {
+            let newa = Number(document.getElementById("input1").value); // weight
+            let newb = Number(document.getElementById("input2").value); // height
+            let result = newa / (newb * newb);
+            document.getElementById("resultArea").innerHTML = "Result BMI is: " + result.toFixed(2);
+        }
+
+        // 5. Calculate Total Minute (Hour * 60 + Minute)
+        function calcTotalMinute() {
+            let newa = Number(document.getElementById("input1").value); // hour
+            let newb = Number(document.getElementById("input2").value); // minute
+            let result = (newa * 60) + newb;
+            document.getElementById("resultArea").innerHTML = "Result total minute is: " + result;
+        }
+
+        // 6. Find Max Value
+        function findMax() {
+            let newa = Number(document.getElementById("input1").value);
+            let newb = Number(document.getElementById("input2").value);
+            let result = Math.max(newa, newb);
+            document.getElementById("resultArea").innerHTML = "Result maxvalue is: " + result;
+        }
+
+        // 7. Reset Form
+        function resetForm() {
+            document.getElementById("input1").value = "";
+            document.getElementById("input2").value = "";
+            document.getElementById("resultArea").innerHTML = "Result is: ";
+        }
+    </script>
+    </body>
+</html>
